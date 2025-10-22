@@ -1,11 +1,6 @@
-<<<<<<< HEAD
+
 flask
 flask-socketio
 eventlet
 gunicorn
-=======
-flask
-flask-socketio
-eventlet
-gunicorn
->>>>>>> 174758a (Fix folder structure for Flask templates and static files)
+
